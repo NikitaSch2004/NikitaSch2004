@@ -1,94 +1,48 @@
-# Nikita Schimbatoru
+# Nikita Schimbătoru
 
-**Final-Year Information Technology Student | Backend & Full-Stack Developer**  
-📍 Brașov, Romania  
+**Final-year Information Technology student · Backend & Full-Stack Developer**
+📍 Brașov, Romania
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-NikitaShimbatoru-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikita-schimbatoru/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nikita--schimbatoru-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikita-schimbatoru/)
 [![Email](https://img.shields.io/badge/Email-nikitaschimbatoru%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nikitaschimbatoru@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-NikitaSch2004-181717?style=flat&logo=github&logoColor=white)](https://github.com/NikitaSch2004)
 
----
+I study at **Transilvania University of Brașov** (Faculty of IESC). I mostly build backends with Django, mobile and web front ends with React Native and React, and I like making C/C++ code fast.
 
-## 👨‍💻 About Me
+## Featured projects
 
-Final-year Information Technology student at **Transilvania University of Brașov** (Faculty of IESC) with hands-on experience in backend and full-stack development, API design, and AI-driven automation. Proficient in **Python (Django)**, **React / React Native**, **C++**, and **PostgreSQL**. Passionate about building robust software solutions, learning modern technologies, and contributing to impactful engineering projects.
+### [LaneDetector](https://github.com/NikitaSch2004/LaneDetector) · C, OpenMP, ARM NEON, POSIX threads
+Lane detection written from scratch, without OpenCV: Canny, Hough transform and temporal smoothing. Profiled and optimized stage by stage until the vision kernels reached **~700 FPS on 720p video**, 8× faster than the first in-memory version, with each optimization checked frame by frame.
 
-- 🎓 **Education:** B.Sc. in Information Technology, Faculty of IESC @ Transilvania University of Brașov (Final Year)
-- 💼 **Experience:**
-  - **Backend Developer (Erasmus Summer Practice)** @ *Proton Energy Solutions* (Jul. 2025 – Oct. 2025)
-  - **AI Code Evaluation & Technical QA (Freelance)** (Nov. 2025 – Mar. 2026)
-- 🌐 **Volunteering:** Contributing to developing and maintaining the official website ([atbbrasov.ro](https://atbbrasov.ro)) for the Association of Bessarabian Youth in Brașov.
-- 🗣️ **Languages:** Romanian (Native), English (Proficiency — C1).
+### [AI Pago: Bill Audit](https://github.com/Alickrool/PagoIAmTeapot) · React Native, TypeScript, Django REST Framework, Gemini
+🏅 **Top 3, Pago AI Hackathon** (Nov. 2026). An AI auditor reads a utility bill from a photo or PDF and flags anomalies before you pay. Team of two; **I built the mobile app.**
 
----
+### [Renewable Energy Monitoring](https://github.com/NikitaSch2004/RenewableMonitoring) · Django, JWT, React
+Erasmus summer practice at Proton Energy Solutions (2025), team of three. **I built** the backend for planned maintenance, file management, the admin-panel API and the current-user endpoint.
 
-## 🛠️ Technical Skills
+### [DayFlow](https://github.com/sredeo/Proiect-KRONSOFT-DayFlow) · React Native, Django REST, PostgreSQL
+Kronsoft Hackathon productivity app, team of eight. **I built the nutrition module** end to end, from the API to the mobile screen.
 
-- **Languages:** Python, JavaScript, C++, C, C#, Java, SQL, HTML5 / CSS3, GLSL
-- **Backend & APIs:** Django, Django REST Framework, RESTful APIs, Spring Boot, .NET
-- **Frontend & Mobile:** React.js, React Native, Vite, Expo Go
-- **Graphics & Systems:** Modern OpenGL (3.3+ Core), GLSL, GLFW, GLUT, CMake, performance engineering in C (OpenMP, SIMD / ARM NEON, POSIX threads, profiling)
-- **Databases & Cloud/Tools:** PostgreSQL, SQLite, MySQL, Docker, Git, GitHub, Linux, Windows, Postman
+## More projects
 
----
+| Project | What it is |
+|---|---|
+| [CodeStorm PDF tool](https://github.com/AlexMotoasca/CodeStormProject) | 🏅 Top 5 at CodeStorm (2026). I wrote the PDF parsing and Gemini query layer |
+| [social-network-app](https://github.com/NikitaSch2004/social-network-app) | React + Django microblogging app with token auth, feeds, replies and likes |
+| [opengl-3d-car](https://github.com/NikitaSch2004/opengl-3d-car) | Modern OpenGL renderer with model loading and custom GLSL shaders |
+| [Impresso](https://github.com/NikitaSch2004/Impresso) | University project: Django site for a café with reservations and a staff dashboard |
+| [cpp-tetris-game](https://github.com/NikitaSch2004/cpp-tetris-game) | Tetris in C++17 and OpenGL |
 
-## 🏆 Hackathons & Team Projects
+## Experience and volunteering
 
-| Event | Project | Result | My role |
-|---|---|---|---|
-| **Pago AI Hackathon**, Brașov (Nov. 2026) | [AI Pago — Bill Audit](https://github.com/Alickrool/PagoIAmTeapot) | 🏅 **Top 3**  | Whole mobile app (React Native / Expo) |
-| **Kronsoft Hackathon** (Apr.–May 2026) | [DayFlow — Habit & Routine Tracker](https://github.com/sredeo/Proiect-KRONSOFT-DayFlow) | MVP delivered | Nutrition module, backend → mobile |
-| **CodeStorm** (Apr. 2026) | [CodeStorm PDF Automation Tool](https://github.com/AlexMotoasca/CodeStormProject) | 🏅 **Top 5** | PDF parsing + Gemini query layer |
-| **Proton Energy Solutions** internship (2025) | [Renewable Energy Monitoring](https://github.com/NikitaSch2004/RenewableMonitoring) | Internship project | Backend modules (Django REST) |
+- **Backend Developer**, Erasmus summer practice, Proton Energy Solutions (Jul. – Sep. 2025)
+- **AI Code Evaluation & Technical QA**, freelance (Jan. – Jul. 2024)
+- **Volunteer** developer and maintainer for [atbbrasov.ro](https://atbbrasov.ro), Association of Bessarabian Youth in Brașov
 
-### [AI Pago — Bill Audit](https://github.com/Alickrool/PagoIAmTeapot)
-> **Stack:** React Native (Expo, TypeScript), Django REST Framework, Google Gemini  
-> **Pago AI Hackathon, 16–17 Nov 2026:** before you press *Pay*, an AI auditor reads a utility or telecom bill from a photo or PDF, flags anomalies (estimated index, forgotten add-ons, above-market prices) and answers questions about any line, using a fact-checked base of Romanian regulations.  
-> **My part:** built the mobile app: camera-first multi-page scan, Overview and Providers tabs with charts, three interface modes (Innovative / Professional / Classic), submit-reading and pay-confirmation flows, search and voice search, provider archive, plus the app side of scan validation with tests.  
-> **Team:** [@Alickrool](https://github.com/Alickrool) (backend + AI) and me (mobile app).
+## Skills
 
-### [DayFlow — Habit & Routine Tracker](https://github.com/sredeo/Proiect-KRONSOFT-DayFlow)
-> **Stack:** React Native, Django REST, PostgreSQL, Google Maps API, Gemini AI  
-> **Kronsoft Hackathon MVP:** Full-stack mobile productivity application built with an 8-person team. Features daily schedule organization, nutrition tracking, Google Maps real-time travel calculations, and Gemini AI personalized workout/diet suggestions.  
-> **My part:** built the nutrition tracking module end-to-end, from the Django REST app (models, serializers, service layer, endpoints) to the React Native (TypeScript) nutrition screen and its API client.  
-> **Team:** [@sredeo](https://github.com/sredeo), [@Alickrool](https://github.com/Alickrool), [@Nedeee](https://github.com/Nedeee), [@Bogdan2526](https://github.com/Bogdan2526), [@RobertNita7](https://github.com/RobertNita7), [@12Fox21](https://github.com/12Fox21), Gabriel Cojocaru and me.
-
-### [CodeStorm PDF Automation Tool](https://github.com/AlexMotoasca/CodeStormProject)
-> **Stack:** Python, Google Gemini API, PDF Manipulation, REST APIs  
-> **Top 5 — CodeStorm Competition:** Academic document generation system that saves faculty manual paperwork by utilizing Gemini AI for structured data extraction and automated syllabus/schedule generation.  
-> **My part:** wrote the PDF parsing (pypdf) and the Gemini query layer that analyses course syllabi and cross-checks them against the curriculum plan.  
-> **Team:** [@AlexMotoasca](https://github.com/AlexMotoasca), [@iSebi127](https://github.com/iSebi127) and me.
-
-### [Renewable Energy Monitoring Platform](https://github.com/NikitaSch2004/RenewableMonitoring)
-> **Stack:** Django REST Framework, JWT auth, React (JSX)  
-> **Erasmus summer practice @ Proton Energy Solutions (2025):** web platform for monitoring renewable-energy facilities, with maps, forecast data, planned maintenance, file management and an admin panel.  
-> **My part:** backend for planned maintenance, the files section, the admin-panel API and the `/me/` user endpoint.  
-> **Team:** [@Alickrool](https://github.com/Alickrool), [@Afonia27](https://github.com/Afonia27) and me. Public copy of the team's private repo, with full commit history (database and credentials removed).
-
----
-
-## 🚀 Featured Projects
-
-### [LaneDetector — Real-Time Lane Detection in C](https://github.com/NikitaSch2004/LaneDetector)
-> **Stack:** C, OpenMP, SIMD (ARM NEON), POSIX threads, FFmpeg pipes, no OpenCV  
-> Lane detection pipeline written from scratch: Canny edge detector, Hough transform and temporal smoothing. Profiled and optimized stage by stage to **~700 FPS on 720p video** (8× faster than the first in-memory version, on par with OpenCV for the same steps), with every optimization verified frame by frame. The whole program runs 10–15× faster than real time and is limited only by the hardware video encoder.
-
-### [social-network-app](https://github.com/NikitaSch2004/social-network-app)
-> **Stack:** React 18, Vite, Django (JSON REST API), SQLite, hand-written token auth and CORS middleware  
-> Decoupled full-stack microblogging platform featuring secure token authentication, live public and following feeds, threaded replies, post liking, and user profiles.
-
-### [Impresso](https://github.com/NikitaSch2004/Impresso)
-> **Stack:** Python 3.11, Django 5.0, HTML5 / CSS3, JavaScript  
-> Commercial web platform developed for Impresso Coffee & Bar in Brașov. Features online table reservations, an interactive gamified "Wheel of Fortune" (Roata Norocului) promotion with receipt verification, and administrative staff dashboards.
-
-### [opengl-3d-car](https://github.com/NikitaSch2004/opengl-3d-car)
-> **Stack:** C++17, Modern OpenGL (Core Profile), GLSL Shaders, GLFW, GLEW, Assimp, GLM  
-> Real-time 3D rendering engine featuring Assimp 3D model loading (`car.obj`), custom GLSL shaders (Phong specular lighting, procedural sky with world-space animated clouds, procedural road markings), and an orbit mouse camera.
-
-### More projects
-- [cpp-tetris-game](https://github.com/NikitaSch2004/cpp-tetris-game): C++17 / OpenGL Tetris with ghost piece, line clearing and progressive difficulty.
-- [WeatherWebApp](https://github.com/NikitaSch2004/WeatherWebApp): Flask + SQLite weather app, final project for Harvard CS50x.
-- [FlappyBirdClone](https://github.com/NikitaSch2004/FlappyBirdClone): small game made to learn the Godot engine (GDScript).
-- [CS50X](https://github.com/NikitaSch2004/CS50X) and [CS50W](https://github.com/NikitaSch2004/CS50W): coursework from Harvard's CS50 courses (C, Python, web).
-
----
+- **Languages:** Python, C, C++, TypeScript, JavaScript, Java, C#, SQL, GLSL
+- **Backend:** Django, Django REST Framework, Spring Boot, .NET, JWT
+- **Frontend and mobile:** React, React Native, Expo, Vite
+- **Systems and graphics:** OpenMP, ARM NEON, POSIX threads, profiling, OpenGL, CMake
+- **Data and tools:** PostgreSQL, MySQL, SQLite, Docker, Git, Linux
+- **Spoken:** Romanian (native), English (C1)
